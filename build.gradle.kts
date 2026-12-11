@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("xyz.theprogramsrc:simplecoreapi:0.6.2-SNAPSHOT")
+    compileOnly("xyz.theprogramsrc:simplecoreapi:1.0.1")
     compileOnly("xyz.theprogramsrc:filesmodule:0.2.0-SNAPSHOT")
     
     implementation("org.json:json:20230227")
